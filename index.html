@@ -1,74 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plainring: Ringtone Maker for iPhone</title>
-<meta name="description" content="Make a ringtone from audio you already have. First ringtone free, then a one-time unlock. No subscription, no ads, no account.">
-<meta name="theme-color" content="#15803d">
-<link rel="icon" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Plainring: Ringtone Maker for iPhone">
-<meta property="og:description" content="Make a ringtone from audio you already have. First ringtone free, then a one-time unlock. No subscription, no ads, no account.">
-<meta property="og:image" content="https://alderlips.github.io/plainring-site/og.png">
-<meta property="og:url" content="https://alderlips.github.io/plainring-site/">
-<meta name="twitter:card" content="summary_large_image">
-<style>
-:root{color-scheme:light dark;--bg:#fff;--ink:#1c1c1e;--muted:#636366;--line:#e5e5ea;--card:#f2f2f7;--accent:#15803d}
-@media (prefers-color-scheme:dark){:root{--bg:#000;--ink:#f2f2f7;--muted:#98989f;--line:#2c2c2e;--card:#1c1c1e;--accent:#4ade80}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
-main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.brand{color:var(--ink);text-decoration:none;font-weight:700;font-size:19px;display:flex;align-items:center;gap:10px}
-nav{display:flex;gap:18px;font-size:15px}nav a{color:var(--muted);text-decoration:none}nav a[aria-current]{color:var(--ink);font-weight:600}
-h1{font-size:clamp(2rem,6vw,2.75rem);line-height:1.15;letter-spacing:-.02em;margin:48px 0 12px}
-h2{font-size:21px;line-height:1.3;margin:40px 0 8px}
-h3{font-size:17px;margin:24px 0 4px}
-.sub{color:var(--muted);font-size:19px;margin-top:0}
-.meta{color:var(--muted);font-size:15px}
-a{color:var(--accent)}
-.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:15px;color:var(--muted)}
-.card{background:var(--card);border-radius:16px;padding:16px 20px;margin:20px 0}.card p{margin:6px 0}
-ol,ul{padding-left:22px}li{margin:6px 0}
-footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer a{color:var(--muted)}
-.hero-icon{display:block;margin:40px 0 -24px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plainring | Make talking ringtones and trim audio on iPhone</title>
+  <meta name="description" content="Make a talking iPhone ringtone from a phrase or turn your own video, voice memo or audio file into a ringtone. First export free. No ads or subscription.">
+  <link rel="canonical" href="https://alderlips.github.io/plainring-site/">
+  <meta name="theme-color" content="#fbf8f0">
+  <meta name="apple-itunes-app" content="app-id=6828009036">
+  <link rel="icon" href="brand.svg">
+  <link rel="apple-touch-icon" href="touch.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Plainring | Make talking ringtones and trim audio on iPhone">
+  <meta property="og:description" content="Make a talking iPhone ringtone from a phrase or turn your own video, voice memo or audio file into a ringtone. First export free. No ads or subscription.">
+  <meta property="og:image" content="https://alderlips.github.io/plainring-site/cover.jpg">
+  <meta property="og:url" content="https://alderlips.github.io/plainring-site/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="plainring.css">
 </head>
 <body>
+<header>
+  <a class="brand" href="./"><img src="brand.svg" alt="" width="38" height="38">Plainring</a>
+  <nav aria-label="Main"><a class="how-link" href="#how">How it works</a><a href="#guides">Guides</a><a href="support.html">Support</a></nav>
+</header>
 <main>
-<header><a class="brand" href="index.html"><img src="icon.png" alt="" width="30" height="30">Plainring</a><nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
-
-<img class="hero-icon" src="icon.png" alt="The Plainring app icon: a white bell with a green waveform cut out of it" width="96" height="96">
-<h1>Make a ringtone from audio you already have.</h1>
-<p class="sub">Pick a song file, a video or a voice memo, choose the best 29 seconds and set it as your ringtone. Your first ringtone is free.</p>
-<p><span class="badge">Coming soon to the App Store</span> <span class="meta" style="white-space:nowrap">iPhone · iOS 18 or later</span></p>
-
-<h2>How it works</h2>
-<ol>
-<li><strong>Pick the sound.</strong> A file from Files or iCloud Drive, a video or screen recording, a voice memo, a song stored on your iPhone, or a new recording.</li>
-<li><strong>Choose the part.</strong> Drag the handles, play it back and add a fade in or out. A ringtone can be up to 29.5 seconds long.</li>
-<li><strong>Set it.</strong> On iOS 26 and later, tap Share Ringtone, then Use as Ringtone. On iOS 18 to 25, Plainring walks you through GarageBand, Apple's free app.</li>
-</ol>
-<p class="meta">Songs from Apple Music and other copy-protected audio can't be used: iOS doesn't let any app read them.</p>
-
-<h2>Two handy extras</h2>
-<ul>
-<li><strong>Find the best part.</strong> One tap picks the catchiest 29.5 seconds of a long song, and Undo puts it back.</li>
-<li><strong>Talking ringtones.</strong> Type what it should say, like "Mom is calling", pick a voice and an optional soft melody, and it becomes a ringtone. It all happens on your iPhone.</li>
-</ul>
-
-<h2>One price, no subscription</h2>
-<p>After your free first ringtone, Plainring Unlimited is a one-time purchase: $1.99 in the US, and the App Store shows the price in your currency before you buy. It never renews. There are no ads, no account and no trial to cancel.</p>
-
-<h2>Your audio stays on your iPhone</h2>
-<p>Plainring has no servers and collects no data. Everything happens on your iPhone, and it works offline. Read the <a href="privacy.html">privacy policy</a>.</p>
-
-<h2>Questions?</h2>
-<p>Start with <a href="support.html">Support</a>, or email <a href="mailto:alder.lips@gmail.com?subject=Plainring">alder.lips@gmail.com</a>.</p>
-
-<footer><span>© 2026 Alder Lips</span><span><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></span></footer>
+<section class="hero" aria-labelledby="headline">
+  <div class="copy">
+    <p class="eyebrow"><svg width="26" height="21" viewBox="0 0 26 21" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" aria-hidden="true"><path d="M2 9v3m5.5-7v11M13 2v17m5.5-13v9M24 9v3"/></svg>Ringtone maker for iPhone</p>
+    <h1 id="headline">Give your <br>ringtone a <br><em>punchline.</em></h1>
+    <p class="lead">Turn a favorite video, a voice memo or an inside joke into a ringtone. You can even type a line and let your iPhone say it.</p>
+    <div class="offer">
+      <a class="store" href="https://apps.apple.com/app/id6828009036" aria-label="Download Plainring on the App Store">
+        <svg viewBox="0 0 28 34" height="33" width="28" fill="currentColor" aria-hidden="true"><path d="M23 18.1c0-3.1 1.8-5.3 4-6.5-1.6-2.3-4.1-3.5-6.6-3.6-2.6-.3-5.1 1.6-6.4 1.6S10.5 8 8.3 8C5.4 8.1 2.7 9.7 1.2 12.5c-3 5.3-.1 13.4 2.7 17.4 1.4 2 3 4.1 5 4 2-.1 2.8-1.3 5.4-1.3s3.4 1.3 5.6 1.2 3.7-2 5-4c1.6-2.2 2.3-4.3 2.7-5.4-2.8-1.1-4.6-3.5-4.6-6.3ZM18.9 5.4c1.1-1.4 1.9-3.3 1.7-5.3-1.7.1-3.9 1.2-5.1 2.6-1.1 1.3-2.1 3.3-1.8 5.1 2 .2 3.9-.9 5.2-2.4Z"/></svg>
+        <span><small>Download on the</small>App Store</span>
+      </a>
+      <p><strong>First ringtone free.</strong><br>No ads or subscription.</p>
+    </div>
+  </div>
+  <section class="deck" aria-label="Ringtone previews from the next update">
+    <div class="album" aria-hidden="true">
+      <div class="vinyl"><div class="label"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22 3.4 13.4C-4.7 5.9 6.1-2.6 12 4.8 17.9-2.6 28.7 5.9 20.6 13.4Z"/></svg></div></div>
+      <img src="cover.jpg" width="940" height="940" alt="" fetchpriority="high">
+    </div>
+    <div class="player" hidden>
+      <div class="track">
+        <div class="titles" aria-live="polite">
+          <div class="eyebrow"><span id="num">01 / 03</span> Next update preview</div>
+          <strong id="song">Mom means business</strong>
+        </div>
+        <div class="buttons">
+          <button type="button" id="prev" aria-label="Previous ringtone"><svg viewBox="0 0 24 24"><path d="M4 5h3v14H4zM20 5v14L8 12Z"/></svg></button>
+          <button type="button" id="play" aria-label="Play Mom means business"><svg viewBox="0 0 24 24"><path class="play" d="M6 4a1 1 0 0 1 1.5-.85l13 8a1 1 0 0 1 0 1.7l-13 8A1 1 0 0 1 6 20Z"/><path class="pause" d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg></button>
+          <button type="button" id="next" aria-label="Next ringtone"><svg viewBox="0 0 24 24"><path d="M17 5h3v14h-3zM4 5v14l12-7Z"/></svg></button>
+        </div>
+      </div>
+      <div class="progress"><div class="seek"><svg id="wave" viewBox="0 0 400 36" preserveAspectRatio="none" aria-hidden="true"></svg><input aria-label="Ringtone position" type="range" min="0" max="19.39" step="0.05" value="0"></div><span id="timer">0:19</span></div>
+      <p id="error" role="status" hidden></p>
+    </div>
+    <audio aria-label="Mom means business" src="mom.mp3" preload="none" controls></audio>
+    <noscript><p>Next update preview · Mom means business</p><p><a href="boss.mp3">Just a quick question</a> · <a href="late.mp3">Five minutes away</a></p></noscript>
+  </section>
+</section>
+<section class="how" id="how">
+  <h2>Make it yours.</h2>
+  <ol>
+    <li><h3>Pick a sound</h3><p>Choose a video, record your voice or type a phrase. Try “Mom knows you’re home.”</p></li>
+    <li><h3>Find the good bit</h3><p>Trim a clip to the exact moment you want. For a talking ringtone, pick a voice and hear it out loud.</p></li>
+    <li><h3>Let it ring</h3><p>Export and choose <b>Use as Ringtone</b> on iOS 26 or later. On iOS 18, finish in <a href="support.html">GarageBand</a>.</p></li>
+  </ol>
+</section>
+<section id="guides" class="guides">
+  <h2>Ringtone guides</h2>
+  <ul class="guide-list">
+    <li><a href="iphone-video-to-ringtone.html">Turn a video into an iPhone ringtone</a></li>
+    <li><a href="talking-ringtone-iphone.html">Make a talking ringtone for one caller</a></li>
+    <li><a href="ringtune-alternative.html">Plainring and RingTune compared</a></li>
+  </ul>
+</section>
+<section class="outro">
+  <h2>One ringtone free. <em>Keep it forever.</em></h2>
+  <p>Want to make more? A single $1.99 purchase in the US unlocks unlimited exports. Prices vary by country.</p>
+  <a class="cta" href="https://apps.apple.com/app/id6828009036">Get Plainring for iPhone</a>
+</section>
 </main>
+<footer><span>© 2026 Alder Lips</span><nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></footer>
+<script src="player.js"></script>
 </body>
 </html>
