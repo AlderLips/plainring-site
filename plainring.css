@@ -139,3 +139,4 @@ footer{padding:32px 0;gap:18px;font-size:14px;color:var(--muted)}
   .titles .eyebrow{letter-spacing:0;font-size:8.5px}button{width:32px}#play{width:43px;height:43px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+html:has(.vinyl){overflow-x:clip}
