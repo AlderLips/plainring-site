@@ -1,0 +1,92 @@
+/* Directory on the homepage */
+.guide-index,.guide-end{border-top:1px solid var(--line);padding-block:clamp(38px,5vw,70px)}
+.guide-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7%;margin-top:42px}
+.guide-index h3{color:#ae3214;border-bottom:1px solid var(--line);padding-bottom:18px}
+.guide-index a{font-size:clamp(18px,1.58vw,22px)}
+.guide-index a:after,.guides a:after{color:#c23210}
+
+/* Guide cover */
+.opening{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:4%;padding:clamp(48px,5vw,74px) 0}
+.opening h1{font-size:clamp(49px,5.25vw,75px);letter-spacing:-.068em;line-height:1;margin:22px 0;text-wrap:balance}
+.opening em,.guide-end em{color:#cf3411;letter-spacing:-.06em}
+.opening .lead{max-width:29em;text-wrap:pretty}
+.opening .minor{margin-top:14px}
+.skip{display:inline-flex;align-items:center;gap:8px;letter-spacing:-.015em;font-size:16px;font-weight:600;text-decoration:none;padding:10px 0}
+.skip span{color:#be3012;font-size:21px}
+.opening .offer{gap:26px;flex-wrap:wrap}
+.device{position:relative;display:grid;place-items:center;isolation:isolate}
+.device:before,.device:after{position:absolute;content:"";z-index:-1;width:90%;aspect-ratio:1;border-radius:50%}
+.device:before{background:repeating-radial-gradient(circle,#ffd4b000 0 4px,#ffbb8e 4px 5px),#ffe1cb;transform:translate(5%,-3%)}
+.device:after{width:63%;background:#fd5a2e;transform:translate(6%,-4%)}
+.device a{display:block;width:52%;max-width:236px;background:#1d1b18;padding:5px;border-radius:15% / 7%;box-shadow:0 2px 3px #20140345,0 20px 34px -15px #47291975;transform:rotate(3deg);cursor:zoom-in}
+.device img{display:block;width:100%;height:auto;border-radius:13.6% / 6.3%}
+
+/* Reading column */
+.lesson{max-width:740px;margin:0 auto;padding:clamp(38px,5vw,64px) 0;line-height:1.64;font-size:clamp(17px,1.55vw,19px);letter-spacing:-.012em}
+.opening{border-bottom:1px solid var(--line)}
+.lesson p,.lesson ol,.lesson ul{margin-bottom:18px}
+.lesson ol,.lesson ul{padding-left:1.35em}
+.lesson li{margin:0 0 16px;padding-left:6px}
+.lesson li::marker{font-weight:bold;color:#b93211}
+.lesson a{color:#a83214}
+.lesson h2{font-size:clamp(30px,3vw,41px);letter-spacing:-.045em;line-height:1.09;margin:48px 0 20px;text-wrap:balance}
+.lesson h2:first-child{margin-top:0}
+.lesson h3{font-size:23px;margin:30px 0 10px;letter-spacing:-.035em;line-height:1.2}
+.lesson [id]{scroll-margin-top:24px}
+.lesson>:last-child{margin-bottom:0}
+.minor{font-size:15px;color:var(--muted)}
+.tip,.sample{border-left:3px solid var(--red);background:#f5eddf;padding:19px 24px;margin:26px 0}
+.walkthrough{display:grid;grid-template-columns:1fr 202px;gap:36px;align-items:center}
+.walkthrough video{display:block;width:100%;height:auto;border-radius:18px;background:#191615;aspect-ratio:9/16}
+.sample,.lesson .songs li{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.sample figcaption span{color:var(--muted);font-size:15px;display:block}
+.lesson .songs{list-style:none;padding:0}
+.lesson .songs li{border-bottom:1px solid var(--line);padding:14px 0;margin:0}
+.lesson audio{display:block;width:min(100%,310px)}
+.price{width:100%;border-collapse:collapse;font-size:.94em;margin:28px 0 14px}
+.price caption{text-align:left;font-weight:bold;font-size:1.2em;margin-bottom:12px}
+.price th,.price td{text-align:left;border-bottom:1px solid var(--line);padding:15px 10px}
+.price thead{background:#f4ede0}
+.price tbody th{font-weight:500}
+.price td:last-child{font-weight:600}
+.guide-end{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.guide-end p{max-width:36em;color:var(--muted);margin-top:18px}
+.guide-end .cta{flex-shrink:0;text-align:center}
+
+@media(max-width:900px){
+  .opening{grid-template-columns:1.4fr 1fr}
+  .opening .offer{gap:18px}
+  .device a{width:63%}
+  .guide-end{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:740px){
+  .guide-columns,.opening,.walkthrough{grid-template-columns:1fr;gap:30px}
+  .opening{padding:38px 0 44px}
+  .opening h1{font-size:clamp(38px,9vw,54px);margin:16px 0 18px}
+  .opening .lead{font-size:18px}
+  .opening .minor{font-size:14px}
+  .opening .offer{margin-top:20px;gap:8px 18px}
+  .opening .skip{font-size:15px}
+  .device{width:100%;max-width:324px;margin:auto}
+  .device a{width:57%}
+  .guide-columns{margin-top:30px}
+  .guide-index h3{padding-bottom:13px}
+  .walkthrough{gap:6px}
+  .walkthrough video{max-width:230px;justify-self:center}
+  .lesson h2{margin-top:36px}
+  .sample,.tip{padding:16px}
+  .price{font-size:15px;line-height:1.4}
+  .price th,.price td{padding:12px 6px}
+}
+@media(max-width:390px){
+  .opening .offer{gap:5px 12px}
+  .opening .skip{font-size:14px;gap:4px}
+  .opening .store{font-size:19px;padding-inline:10px}
+  .price{font-size:14px}
+  .opening h1{overflow-wrap:break-word}
+}
+@media(max-width:355px){
+  .opening .skip{width:100%;padding:5px 0}
+  .opening h1{font-size:35px}
+  header nav{gap:12px}
+}
