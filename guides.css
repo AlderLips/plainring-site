@@ -49,6 +49,12 @@
 .price thead{background:#f4ede0}
 .price tbody th{font-weight:500}
 .price td:last-child{font-weight:600}
+.versus{table-layout:fixed;overflow-wrap:break-word}
+.versus th,.versus td{vertical-align:top;line-height:1.45}
+.versus thead td{width:22%}
+.versus tbody td,.versus td:last-child{font-weight:400}
+.lesson .versus ul{list-style:none;padding:0;margin:0}
+.lesson .versus li{padding:0;margin:0 0 6px}
 .guide-end{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .guide-end p{max-width:36em;color:var(--muted);margin-top:18px}
 .guide-end .cta{flex-shrink:0;text-align:center}
@@ -77,6 +83,13 @@
   .sample,.tip{padding:16px}
   .price{font-size:15px;line-height:1.4}
   .price th,.price td{padding:12px 6px}
+}
+@media(max-width:590px){
+  .versus,.versus thead,.versus tbody{display:block}
+  .versus tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .versus thead td{display:none}
+  .versus tbody th{grid-column:1/-1;border-bottom:0;padding-bottom:0;font-weight:700}
+  .versus th,.versus td{min-width:0}
 }
 @media(max-width:390px){
   .opening .offer{gap:5px 12px}
